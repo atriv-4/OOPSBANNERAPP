@@ -1,9 +1,9 @@
 /**
  * OOPS Banner Application
- * UC4 - Refactored using String Array and Loop
+ * UC5 - Inline Array Initialization with String.join()
  *
  * @author Aadya
- * @version 1.3
+ * @version 1.4
  */
 
 public class OOPSBannerApp {
@@ -11,7 +11,6 @@ public class OOPSBannerApp {
     public static void main(String[] args) {
 
         String[] banner = {
-
             String.join("  ", " ***** ", " ***** ", " ***** ", " ***** "),
             String.join("  ", "*     *", "*     *", "*     *", "*      "),
             String.join("  ", "*     *", "*     *", "*     *", " ***** "),
@@ -19,7 +18,6 @@ public class OOPSBannerApp {
             String.join("  ", "*     *", "*     *", "*     *", " ***** "),
             String.join("  ", "*     *", "*     *", "*     *", "*      "),
             String.join("  ", " ***** ", " ***** ", " ***** ", " ***** ")
-
         };
 
         for (String line : banner) {
