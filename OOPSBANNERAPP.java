@@ -1,55 +1,29 @@
 /**
  * OOPS Banner Application
- * UC3 - Refactored using String.join()
- * 
+ * UC4 - Refactored using String Array and Loop
+ *
  * @author Aadya
- * @version 1.2
+ * @version 1.3
  */
 
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
 
-        System.out.println(String.join("  ",
-                " ***** ",
-                " ***** ",
-                " ***** ",
-                " ***** "));
+        String[] banner = {
 
-        System.out.println(String.join("  ",
-                "*     *",
-                "*     *",
-                "*     *",
-                "*      "));
+            String.join("  ", " ***** ", " ***** ", " ***** ", " ***** "),
+            String.join("  ", "*     *", "*     *", "*     *", "*      "),
+            String.join("  ", "*     *", "*     *", "*     *", " ***** "),
+            String.join("  ", "*     *", "*     *", "*     *", "      *"),
+            String.join("  ", "*     *", "*     *", "*     *", " ***** "),
+            String.join("  ", "*     *", "*     *", "*     *", "*      "),
+            String.join("  ", " ***** ", " ***** ", " ***** ", " ***** ")
 
-        System.out.println(String.join("  ",
-                "*     *",
-                "*     *",
-                "*     *",
-                " ***** "));
+        };
 
-        System.out.println(String.join("  ",
-                "*     *",
-                "*     *",
-                "*     *",
-                "      *"));
-
-        System.out.println(String.join("  ",
-                "*     *",
-                "*     *",
-                "*     *",
-                " ***** "));
-
-        System.out.println(String.join("  ",
-                "*     *",
-                "*     *",
-                "*     *",
-                "*      "));
-
-        System.out.println(String.join("  ",
-                " ***** ",
-                " ***** ",
-                " ***** ",
-                " ***** "));
+        for (String line : banner) {
+            System.out.println(line);
+        }
     }
 }
